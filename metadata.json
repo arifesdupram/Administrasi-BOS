@@ -1,0 +1,6 @@
+{
+  "name": "SI-SPJ BOS — Laporan & Administrasi Dana BOS",
+  "description": "Aplikasi penyusunan laporan BOS, impor RKAS dan BKU Excel multi-item, penghitungan pajak, serta cetak SPJ lengkap lintas tahun anggaran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
